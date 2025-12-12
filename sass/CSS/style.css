@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100dvh;
+  background: linear-gradient(135deg, rgba(8, 5, 34, 0.945) 21%, rgba(19, 17, 76, 0.911) 53%, rgba(8, 5, 34, 0.945) 81%);
+  background-repeat: no-repeat;
+}
+
+.shop {
+  margin-left: 40px;
+  margin-right: 20px;
+}
+.shop .shop__header {
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.shop .shop__title {
+  font-size: 50px;
+  padding-top: 50px;
+}
+
+.barre-gradient {
+  margin-top: -20px;
+  margin-bottom: 80px;
+  height: 6px;
+  width: 100px;
+  border-radius: 30px;
+  background: linear-gradient(91deg, rgb(18, 0, 179) 0%, rgba(105, 240, 188, 0.93) 40%, rgb(222, 230, 0) 73%);
+}
+
+.shop__btn--primary {
+  border: none;
+  padding: 20px 50px 20px 50px;
+  font-size: 26px;
+  border-radius: 20px;
+  color: white;
+  background-color: blue;
+  font-weight: 800;
+}
+
+.shop__btn--secondary {
+  border: none;
+  padding: 20px 50px 20px 50px;
+  font-size: 26px;
+  border-radius: 20px;
+  color: white;
+  background-color: gray;
+  font-weight: 800;
+}
+
+.product-card__badge--promo {
+  background-color: rgba(255, 166, 0, 0.327);
+  border: rgba(255, 166, 0, 0.818) 1px solid;
+  border-radius: 60px;
+  padding: 5px 20px 5px 20px;
+  color: rgb(255, 166, 0);
+}
+
+.product-card__badge--outofstock {
+  background-color: rgba(255, 33, 33, 0.327);
+  border: rgba(223, 8, 8, 0.741) 1px solid;
+  border-radius: 60px;
+  padding: 5px 20px 5px 20px;
+  color: rgb(254, 19, 19);
+}
+
+.product-card__badge--new {
+  background-color: rgba(4, 161, 4, 0.354);
+  border: green 1px solid;
+  border-radius: 60px;
+  padding: 5px 20px 5px 20px;
+  color: rgb(40, 145, 4);
+}
+
+.products {
+  display: flex;
+  justify-content: space-evenly;
+}
+.products .product-card {
+  background-color: #05002a;
+  border-radius: 20px;
+  font-size: 22px;
+  height: 100%;
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.products .product-card .product-card__badge {
+  margin-left: -270px;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+.products .product-card .product-card__title {
+  color: white;
+  font-size: 30px;
+  margin-left: -270px;
+  margin-top: 30px;
+  margin-bottom: 50px;
+}
+.products .product-card .product-card__price {
+  color: gold;
+  font-size: 30px;
+  margin-left: -300px;
+  margin-bottom: 60px;
+}
+.products .product-card .product-card__btn {
+  border: none;
+  padding: 20px 50px 20px 50px;
+  font-size: 26px;
+  border-radius: 20px;
+  color: white;
+  background-color: blue;
+  width: 400px;
+  margin-bottom: 40px;
+  font-weight: 800;
+}
+
+/*# sourceMappingURL=style.css.map */

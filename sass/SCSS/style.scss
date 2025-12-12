@@ -1,0 +1,141 @@
+$contexte: #080142;
+$contexte: linear-gradient(135deg,rgba(8, 5, 34, 0.945) 21%, rgba(19, 17, 76, 0.911) 53%, rgba(8, 5, 34, 0.945) 81%);
+$couleurBlanc: white;
+$color-blue: blue;
+$color-doree: gold;
+$color-green:green;
+$background-btn-product:rgba(4, 161, 4, 0.354);
+$color-btn-product:rgb(40, 145, 4);
+
+body
+{
+    margin: 0;
+    padding: 0;
+    height: 100dvh;
+    background: $contexte;
+    background-repeat: no-repeat;
+}
+
+.shop
+{
+    margin-left: 40px;
+    margin-right: 20px;
+    .shop__header
+    {
+        color: $couleurBlanc;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .shop__title
+    {
+        font-size: 50px;
+        padding-top: 50px;
+    }
+}
+
+.barre-gradient
+{
+    margin-top: -20px;
+    margin-bottom: 80px;
+    height: 6px;
+    width: 100px;
+    border-radius: 30px;
+    background:  linear-gradient(91deg,rgba(18, 0, 179, 1) 0%, rgba(105, 240, 188, 0.93) 40%, rgba(222, 230, 0, 1) 73%);;
+
+}
+
+@mixin card-style($couleurBlanc,$color-blue){
+    border: none;
+    padding: 20px 50px 20px 50px;
+    font-size: 26px;
+    border-radius: 20px;
+    color: $couleurBlanc;
+    background-color: $color-blue;
+}
+.shop__btn--primary
+{
+    @include card-style($couleurBlanc,$color-blue);
+    font-weight: 800;
+}
+
+.shop__btn--secondary
+{
+    @include card-style($couleurBlanc,gray);
+    font-weight: 800;
+}
+
+                    //Bouton de porduction
+@mixin btn-product($background-btn-product,$color-btn-product,$color-green){
+    background-color: $background-btn-product;
+    border: $color-green 1px solid;
+    border-radius: 60px;
+    padding: 5px 20px 5px 20px;
+    color: $color-btn-product;
+
+};
+
+.product-card__badge--promo
+{
+    @include btn-product(rgba(255, 166, 0, 0.327), rgb(255, 166, 0), rgba(255, 166, 0, 0.818));
+};
+
+.product-card__badge--outofstock
+{
+    @include btn-product(rgba(255, 33, 33, 0.327), rgb(254, 19, 19), rgba(223, 8, 8, 0.741));
+}
+
+.product-card__badge--new
+{
+    background-color: rgba(4, 161, 4, 0.354);
+    border: green 1px solid;
+    border-radius: 60px;
+    padding: 5px 20px 5px 20px;
+    color: rgb(40, 145, 4);
+}
+
+                    //Products
+.products
+{
+    display: flex;
+    justify-content: space-evenly;
+    .product-card
+    {
+        background-color: #05002a;
+        border-radius: 20px;
+        font-size: 22px;
+        height: 100%;
+        width: 500px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+            .product-card__badge
+            {
+                margin-left: -270px;
+                margin-top: 40px;
+                margin-bottom: 20px;
+            }
+            .product-card__title
+            {
+                color: $couleurBlanc;
+                font-size: 30px;
+                margin-left: -270px;
+                margin-top: 30px;
+                margin-bottom: 50px;
+            }
+            .product-card__price
+            {
+                color: $color-doree;
+                font-size: 30px;
+                margin-left: -300px;
+                margin-bottom: 60px;
+            }
+            .product-card__btn
+            {
+                @include card-style($couleurBlanc, $color-blue);
+                width: 400px;
+                margin-bottom: 40px;
+                font-weight: 800;
+            }
+    }
+}
